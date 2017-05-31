@@ -12,7 +12,7 @@ So, it provides a convenient way to check the behavior of the program for the di
 
 Simple example of command-line argument in java
 
-In this example, we are receiving only one argument and printing it. To run this java program, you must pass at least one argument from the command prompt.
+**In this example**, we are receiving only one argument and printing it. To run this java program, you must pass at least one argument from the command prompt.
 
 
 `class CommandLineExample{  `
@@ -26,14 +26,14 @@ In this example, we are receiving only one argument and printing it. To run this
 `}  `
 
 
-compile by > javac CommandLineExample.java 
+**compile** by > javac CommandLineExample.java 
  
-run by > java CommandLineExample sonoo  
+**run** by > java CommandLineExample sonoo  
 
-Output: Your first argument is: sonoo
+**Output:** Your first argument is: sonoo
 
 
-source: [CLA](https://en.wikipedia.org/wiki/Command-line_interface)   |
+sources: [CLA](https://en.wikipedia.org/wiki/Command-line_interface)   |
         [C-CLA](https://www.tutorialspoint.com/cprogramming/c_command_line_arguments.htm)   |
         [JAVA-CLA](https://www.javatpoint.com/command-line-argument)   
 
