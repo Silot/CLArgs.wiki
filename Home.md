@@ -30,8 +30,6 @@ Output: Your first argument is: sonoo
 
 
 source: [CLA](https://en.wikipedia.org/wiki/Command-line_interface)
-
-        [C CLA](https://www.tutorialspoint.com/cprogramming/c_command_line_arguments.htm)
-
-        [CLA JAVA](https://www.javatpoint.com/command-line-argument)
+        [C-CLA](https://www.tutorialspoint.com/cprogramming/c_command_line_arguments.htm)
+        [JAVA-CLA](https://www.javatpoint.com/command-line-argument)
 
